@@ -1,2 +1,60 @@
-# portafolio-digital
-Portafolio profesional de proyectos y habilidades.
+# Eduardo Hurtado Palacios
+
+<img src="https://github.com/waldaldo.png" alt="Avatar" width="150"/>
+
+**Ingeniero informático | Apasionado por la Ciberseguridad | Certified in Cybersecurity (CC) de ISC2, AWS Certified Cloud Practitioner | Entusiasta de la innovación tecnológica**
+
+---
+
+### Sobre Mí
+
+Con más de 8 años de experiencia en el sector de las tecnologías de la información y la comunicación (TIC), soy un ejecutivo de negocios GGEE en Telefónica, donde asesoro a grandes empresas en la implementación de soluciones innovadoras y eficientes en conectividad, telecomunicaciones, ciberseguridad y cloud services.
+
+Mi misión es contribuir al desarrollo y la transformación digital de mis clientes, ofreciéndoles un servicio de calidad, personalizado y de confianza. Me apasiona aprender y actualizarme constantemente en el campo de la ciberseguridad y cloud, donde he obtenido certificaciones de ISC2, edX y AWS.
+
+---
+
+### Proyectos Destacados
+
+Aquí hay algunos de los proyectos en los que he trabajado:
+
+*   **[Hello-Python](https://github.com/waldaldo/Hello-Python)**
+*   **[OpenAI-en-Python](https://github.com/waldaldo/OpenAI-en-Python)**
+*   **[portafolio](https://github.com/waldaldo/portafolio)**
+
+---
+
+### Experiencia Profesional
+
+*   **Ejecutivo de Negocios GGEE** - Telefónica (junio de 2023 - Presente)
+*   **Account Manager TIC Pyme** - TeamWork Chile (noviembre de 2019 - junio de 2023)
+*   **Agente independiente** - Appen (agosto de 2022 - abril de 2023)
+*   **Ejecutivo Desarrollo / Supervisor Comercial Segmento Pyme** - Telcongongora Limitada (septiembre de 2015 - julio de 2019)
+*   **Ejecutivo Comercial** - Control Systems Ltda (julio de 2012 - septiembre de 2015)
+*   **Jefe de ventas** - Almacenes Paris (abril de 2008 - julio de 2010)
+*   **Supervisor comercial** - Ripley Chile (agosto de 2006 - abril de 2007)
+*   **Jefe informática** - Ripley Chile (mayo de 2004 - julio de 2006)
+
+---
+
+### Educación
+
+*   **Ingeniero informático mención Ciberseguridad** - Instituto Profesional IPP (2018 - 2022)
+*   **Diplomatura, Administración y Gestión mención Contabilidad y Finanzas** - Universidad de Pacífico - Chile (2008 - 2009)
+
+---
+
+### Certificaciones
+
+*   Certified in Cybersecurity (CC) - ISC2
+*   AWS Cloud Quest: Cloud Practitioner
+*   Certificado Verificado de edX para el curso Fundamentos de Ciberseguridad: un enfoque práctico
+*   BOOTCAMP DESARROLLO APLICACIONES FULL STACK PYTHON TRAINEE
+*   ARQUITECTURA CLOUD - ESPECIALIDAD
+
+---
+
+### Contacto
+
+*   **Email:** [contacto@eduardohurtado.info](mailto:contacto@eduardohurtado.info)
+*   **LinkedIn:** [https://www.linkedin.com/in/eduardohurtadop](https://www.linkedin.com/in/eduardohurtadop)
