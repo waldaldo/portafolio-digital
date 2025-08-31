@@ -18,9 +18,9 @@ Mi misión es contribuir al desarrollo y la transformación digital de mis clien
 
 Aquí hay algunos de los proyectos en los que he trabajado:
 
+*   **[Advanced Network Scanner](https://github.com/waldaldo/advanced-network-scanner)**: Plataforma completa de ciberseguridad con escáner CLI, dashboard web interactivo, API REST, motor de escaneo paralelo, detección de vulnerabilidades CVE y sistema de alertas multicanal.
 *   **[Hello-Python](https://github.com/waldaldo/Hello-Python)**
 *   **[OpenAI-en-Python](https://github.com/waldaldo/OpenAI-en-Python)**
-*   **[portafolio](https://github.com/waldaldo/portafolio)**
 
 ---
 
