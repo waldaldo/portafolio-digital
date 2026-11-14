@@ -19,8 +19,13 @@ Mi misión es contribuir al desarrollo y la transformación digital de mis clien
 Aquí hay algunos de los proyectos en los que he trabajado:
 
 *   **[Advanced Network Scanner](https://github.com/waldaldo/advanced-network-scanner)**: Plataforma completa de ciberseguridad con escáner CLI, dashboard web interactivo, API REST, motor de escaneo paralelo, detección de vulnerabilidades CVE y sistema de alertas multicanal.
-*   **[Hello-Python](https://github.com/waldaldo/Hello-Python)**
-*   **[OpenAI-en-Python](https://github.com/waldaldo/OpenAI-en-Python)**
+*   **[AI Job Search](https://github.com/waldaldo/ai-job-search)**: Framework de búsqueda y postulación a empleo con IA que corre en tu propia máquina: evalúa avisos, adapta tu CV, redacta cartas de presentación y prepara entrevistas.
+*   **[CardioLog](https://github.com/waldaldo/CardioLog)**: App en TypeScript de registro de presión arterial, enfocada en la usabilidad y la privacidad de los datos de salud.
+*   **[Mediatek Fix](https://github.com/waldaldo/mediatek-fix)**: Herramienta en C para la corrección de problemas de firmware en dispositivos MediaTek.
+*   **[MusicScript](https://github.com/waldaldo/MusicScript)**: Script en Python para reproducir música de YouTube Music directamente desde la terminal.
+*   **[WinISOmod](https://github.com/waldaldo/winisomod)**: Modificador de imágenes ISO en Shell para la instalación simplificada de Windows 11.
+*   **[Bug Bounty Books](https://github.com/waldaldo/BugBountyBooks)**: Colección de libros y PDFs sobre seguridad web moderna y bug bounty.
+*   **[Hello-Python](https://github.com/waldaldo/Hello-Python)**: Curso completo de Python desde cero: más de 30 clases, 25 horas de vídeo y código, desde los fundamentos hasta la creación de una API Backend con base de datos.
 
 ---
 
